@@ -1,0 +1,6 @@
+<h1>Parent signal component</h1>
+<h3>Current Count :{{counter()}}</h3>
+<button (click)="increment()">increment</button>
+<button (click)="decrement()">decrement</button>
+<button (click)="reset()">reset</button>
+<app-child-signal [name]="counter()"></app-child-signal>

@@ -1,0 +1,11 @@
+.activeProfile
+{
+    color:green;
+    background:yellow;
+}
+
+.disabledProfile
+{
+    color:grey;
+    background:black;
+}

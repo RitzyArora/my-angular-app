@@ -1,0 +1,23 @@
+<div style="text-align: center;">
+<h1>Login Form</h1>
+
+<form #loginForm="ngForm" (ngSubmit)="onSubmit(loginForm)">
+<div>
+    <label>Email</label>
+    <input type="text" name="email" [(ngModel)]="formData.email" required email #email="ngModel">
+    <div *ngIf="email.invalid && email.touched" style="color:red">Valid email is required</div>
+    <!-- <div *ngIf="!email.value && email.touched" style="color:red"> email is empty</div>
+     <div *ngIf="email.touched" style="color:red"> email is required</div> -->
+</div>
+
+<br>
+<div>
+    <label>Password</label>
+    <input type="password" name="password" [(ngModel)]="formData.password" required minlength="5" #password="ngModel">
+    <div *ngIf="password.invalid && password.touched" style="color:red">password is required</div>
+</div>
+<br>
+<button type="submit" [disabled]="!loginForm.valid">Submit</button>
+
+</form>
+</div>

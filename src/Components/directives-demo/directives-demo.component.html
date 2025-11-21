@@ -1,0 +1,93 @@
+<h1>*Ngif usage</h1>
+<button (click)="showMessage()">Click here to change the message </button>
+<br>
+<h2>{{message}}</h2>
+<h3 *ngIf="isActivated">{{message}}</h3>
+
+<h1>*Ngfor usage</h1>
+<ol>
+    <li *ngFor="let emp of employees">{{emp}}</li>
+</ol>
+
+<h1>*Ngswitch usage</h1>
+<div [ngSwitch]="icecream">
+    <h2 *ngSwitchCase="'chocolate'">I am having chocolate icecream</h2>
+    <h2 *ngSwitchCase="'vanilla'">I am having vanilla icecream</h2>
+    <h2 *ngSwitchCase="'butterscotch'">I am having butterscotch icecream</h2>
+    <h2 *ngSwitchCase="'strawberry'">I am having strawberry icecream</h2>
+    <h2 *ngSwitchDefault>I don't have any ice cream right now</h2>
+
+</div>
+
+<br>
+
+<h1>at the rate if usage</h1>
+@if(isActivated)
+{
+    <h3>Hey the isActivated value is true</h3>
+}
+@else
+{
+    <h3>Hey the isActivated value is false</h3>
+}
+
+<br>
+<h1>at the rate for usage</h1>
+ <ol>
+ @for(emp of employees;track emp)
+    {
+        <li>{{emp}}</li>
+    }
+</ol>
+<!-- 
+<ol>
+    @for(emp of employees;track emp.name)
+    {
+        <li>{{emp.name}}-{{emp.id}}</li>
+    }
+</ol> -->
+
+
+<br>
+<h1>at the rate switch usage</h1>
+@switch(icecream)
+{
+    @case('chocolate')
+    {
+        <h3>Iam having chocolate ice cream</h3>
+    }
+    @case('vanilla')
+    {
+        <h3>Iam having vanilla ice cream</h3>
+    }
+    @case('butterscotch')
+    {
+        <h3>Iam having butterscotch ice cream</h3>
+    }
+    @case('strawberry')
+    {
+        <h3>Iam having strawberry ice cream</h3>
+    }
+    @default
+    {
+        <h3>I don't have any icecream right now!!</h3>
+    }
+}
+
+
+
+<br>
+<h1>NgClass usage</h1>
+<div>
+    <h2 [ngClass]="{'activeProfile':activeProfile,'disabledProfile':disabledProfile}">Message for different profiles</h2>
+</div>
+
+<br>
+<h1>NgStyle usage</h1>
+<h2 [ngStyle]="{'color':'red','backgroundColor':'yellow'}">Hey we are learning directives in angular</h2>
+
+<br>
+<h1>template reference variable usage</h1>
+<input type="text" #info>
+<br>
+<button (click)="displayInfo(info.value)">Display information</button>

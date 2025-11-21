@@ -1,0 +1,14 @@
+<div style="text-align: center;">
+    <h1>Http Client Module Demo</h1>
+    <button (click)="getAllPosts()">Get All Posts</button>
+    <button (click)="createPost()">Create new Post</button>
+    <button (click)="deletePost(3)">Delete Post</button>
+    <button (click)="updatePost()">Update a Post</button>
+    <br>
+    <h2>Posts</h2>
+    <ul>
+        <li *ngFor="let post of data">
+            {{post.title}}
+        </li>
+    </ul>
+</div>

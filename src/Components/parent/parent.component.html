@@ -1,0 +1,5 @@
+<!-- <app-child [userName]="parentUserName"></app-child> -->
+ <!-- <app-child [employee]="employeeInformation"></app-child> -->
+<app-child [userName]="parentUserName" (userNameMessageEvent)="receiveUserNameMessage($event)"></app-child>
+
+<h1>{{receiveMessage}}</h1>

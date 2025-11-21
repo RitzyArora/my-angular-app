@@ -1,0 +1,33 @@
+<h1>Interpolation</h1>
+<h2>{{message}}</h2>
+
+<h1>Property binding</h1>
+<img [src]="imgUrl">
+
+<h1>Event binding</h1>
+<button (click)="sum()">Click here to see the sum</button>
+
+<h1>Two way data binding</h1>
+<h2>{{name}}</h2>
+<input [(ngModel)]="name">
+
+
+<h1>class binding
+</h1>
+<h2 [class.isActive]="isActive" [class.isDisabled]="isDisabled">Hello</h2>
+
+<h1>style binding</h1>
+<div [style.backgroundColor]="backgroundColor">Hey we are learning data binding techniques in Angular</div>
+
+<h1>attribute binding</h1>
+<table border="10px">
+    <tr>
+        <td [attr.colspan]="columnSpan">spanning columns</td>
+    </tr>
+    <tr>
+        <td >spanning columns</td>
+    
+
+        <td>spanning columns</td>
+    </tr>
+</table>
